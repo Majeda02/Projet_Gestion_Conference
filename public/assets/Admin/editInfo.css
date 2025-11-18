@@ -1,0 +1,40 @@
+/* Centrer le formulaire */
+.registration-form {
+    width: 100%; /* Vous pouvez ajuster la largeur selon vos besoins */
+    margin: 20 auto; /* Pour centrer horizontalement */
+    align-items: center;
+}
+
+/* Styliser les cases de saisie */
+.registration-form input[type="text"],
+.registration-form input[type="email"],
+.registration-form input[type="tel"] {
+    border: 1.5px solid #7B68EE;
+    padding: 7px; /* Espacement à l'intérieur de la case */
+    width: 100%;
+    box-sizing: border-box; /* Inclure la bordure et le padding dans la largeur totale */
+    margin-right: 150px; /* Espacement entre les cases */
+    margin-bottom: 20px; /* Espacement entre les lignes */
+}
+
+.title{
+    color: #7B68EE;
+    font-family: "Times New Roman", Times, serif; /* Famille de polices */
+    font-weight: bold; /* Mettre le texte en gras */
+    font-size: 25px; /* Ajuster la taille de la police selon vos préférences */
+}
+
+/* Styliser le bouton */
+.submit-btn {
+    background-color: #7B68EE; 
+    color: white; /* Texte blanc */
+    border: none; /* Pas de bordure */
+    padding: 10px 50px; /* Espacement autour du texte */
+    cursor: pointer; /* Curseur de type pointeur au survol */
+    border-radius: 5px;
+}
+
+/* Mettre en forme les étiquettes de texte */
+.registration-form label p {
+    margin: 15px 0; /* Espacement autour du texte */
+}
